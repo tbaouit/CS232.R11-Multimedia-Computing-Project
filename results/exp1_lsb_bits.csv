@@ -1,0 +1,4 @@
+num_bits,max_capacity_bits,max_capacity_bpp,embedded_bits,psnr_text_db,psnr_full_capacity_db,ssim,ber_percent,runtime_ms
+1,1179648,3.0,320,86.33,51.14,1.0,0.0,33.85
+2,2359296,6.0,320,81.0,44.09,1.0,0.0,29.76
+3,3538944,9.0,320,80.47,37.86,1.0,0.0,31.63
